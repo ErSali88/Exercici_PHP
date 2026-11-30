@@ -1,0 +1,67 @@
+[
+    {
+        "nom": "Laia",
+        "cognoms": "Ferrer Roca",
+        "correu": "laia.ferrer@correu.cat",
+        "usuari": "laiaferrer",
+        "naixement": "1999-03-14",
+        "adreca": "Carrer Major, 12, 2n 1a",
+        "cp": "08172",
+        "poblacio": "Sant Cugat del Vallès",
+        "telefon": "600112233",
+        "origen": "Xarxes socials",
+        "butlleti": "Sí"
+    },
+    {
+        "nom": "Pau",
+        "cognoms": "Vila Serra",
+        "correu": "pau.vila@correu.cat",
+        "usuari": "pauvila",
+        "naixement": "1995-11-02",
+        "adreca": "Avinguda del Vallès, 45",
+        "cp": "08202",
+        "poblacio": "Sabadell",
+        "telefon": "611223344",
+        "origen": "Amics",
+        "butlleti": "No"
+    },
+    {
+        "nom": "Núria",
+        "cognoms": "Martí Puig",
+        "correu": "nuria.marti@correu.cat",
+        "usuari": "nuriamarti",
+        "naixement": "2001-07-21",
+        "adreca": "Plaça de l'Església, s\/n",
+        "cp": "08225",
+        "poblacio": "Terrassa",
+        "telefon": "622334455",
+        "origen": "Cercador",
+        "butlleti": "Sí"
+    },
+    {
+        "nom": "Òscar",
+        "cognoms": "Bosch Mas",
+        "correu": "oscar.bosch@correu.cat",
+        "usuari": "oscarbosch",
+        "naixement": "1988-12-05",
+        "adreca": "Carrer de la Concòrdia, 8",
+        "cp": "08190",
+        "poblacio": "Sant Cugat del Vallès",
+        "telefon": "633445566",
+        "origen": "Amics",
+        "butlleti": "No"
+    },
+    {
+        "nom": "salis",
+        "cognoms": "alvarez",
+        "correu": "salis2@gmail.com",
+        "usuari": "salis1",
+        "naixement": "2000-01-01",
+        "adreca": "Carrer Sant Antoni",
+        "cp": "08172",
+        "poblacio": "Sant Cugat del Vallès",
+        "telefon": "640610589",
+        "origen": "Amics",
+        "butlleti": "Sí"
+    }
+]
