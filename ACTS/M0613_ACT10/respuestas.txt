@@ -1,0 +1,13 @@
+respuestas de la parte 7 - m0613 act10
+
+pregunta 1. la clase es el molde y el objeto es un cliente concreto hecho con ese molde. ejemplo: client es la clase y $aina y $marc son dos objetos.
+
+pregunta 2. para que nadie de fuera toque los datos a lo bruto: la clase decide que deja ver. el getter es la unica puerta, y si cambio como se devuelve el correo solo toco getcorreu() y no todas las paginas.
+
+pregunta 3. da el error too few arguments porque faltan apellidos y correo, que son obligatorios. con un array no pasaba: se creaba igual aunque faltaran claves y el fallo salia paginas despues.
+
+pregunta 4. desdearray() es static porque fabrica el objeto y todavia no existe ninguno, asi que se llama sobre la clase (client::desdearray). nomcomplet() necesita un cliente ya creado porque usa $this, asi que se llama con flecha sobre el objeto.
+
+pregunta 5. porque trabajan con arrays, que es lo unico que guardan los ficheros. el objeto se convierte con toarray() antes de guardar y vuelve con desdearray() al leer, en desaclient() y llegeixclients().
+
+pregunta 6. el primero: una clave mal escrita en un array vale null sin avisar y el error sale paginas despues. con la clase falla al momento y en la linea exacta.

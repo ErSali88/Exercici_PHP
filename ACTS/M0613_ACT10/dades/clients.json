@@ -1,0 +1,30 @@
+[
+    {
+        "nom": "Laia",
+        "cognoms": "Ferrer Roca",
+        "correu": "laia.ferrer@correo.es",
+        "telefon": "600112233",
+        "poblacio": "Sant Cugat del Valles"
+    },
+    {
+        "nom": "Pau",
+        "cognoms": "Vila Serra",
+        "correu": "pau.vila@correo.es",
+        "telefon": "611223344",
+        "poblacio": "Sabadell"
+    },
+    {
+        "nom": "Nuria",
+        "cognoms": "Marti Puig",
+        "correu": "nuria.marti@correo.es",
+        "telefon": "622334455",
+        "poblacio": "Terrassa"
+    },
+    {
+        "nom": "Oscar",
+        "cognoms": "Bosch Mas",
+        "correu": "oscar.bosch@correo.es",
+        "telefon": "",
+        "poblacio": "Sant Cugat del Valles"
+    }
+]
